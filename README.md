@@ -1,6 +1,6 @@
-👋 Hey, I'm Piyush Kushwaha!
+👋 Hey, I'm Gulshan Kushwaha!
 
-💻 B.Tech Student | Cyber Security Enthusiast | Content Creator
+💻 B.Tech Student | Cyber Security Professional| Content Creator
 
 «"Learning today, securing tomorrow. Building my future one step at a time."»
 
@@ -15,7 +15,7 @@ I believe in learning by doing, exploring new technologies, and turning ideas in
 🧑‍💻 About Me
 
 - 🎓 Pursuing B.Tech in Cyber Security.
-- 🔐 Interested in Cyber Security & Ethical Hacking.
+- 🔐 Interested in Cyber Security & Digital forensics.
 - 💡 Exploring programming and modern technologies.
 - 🎥 Creating content to improve my communication and public speaking.
 - 🌱 Always learning something new.
